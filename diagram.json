@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "author": "Jordan",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-led-strip", "id": "tira", "top": -60, "left": 160, "attrs": { "pixels": "60", "pixelSize": "2020" } }
+  ],
+  "connections": [
+    [ "esp:5V", "tira:VDD", "red", [] ],
+    [ "esp:GND.1", "tira:VSS", "black", [] ],
+    [ "esp:18", "tira:DIN", "green", [] ]
+  ]
+}
